@@ -21,7 +21,7 @@ body {
     margin: 0; /* saca los margenes */
 }
 
-/* imÃ¡genes responsivas sin altura o ancho fijo */
+/* imágenes responsivas sin altura o ancho fijo */
 img {
     max-width: 100%;
 }
@@ -38,9 +38,9 @@ h1, h2, h3 {
 
 /* estilos del menu */
 .navbar {
-    padding: 20px 0; /* espacio arriba y abajo */
+    padding: 1.25em 0; /* espacio arriba y abajo */
     background: #a9ecff;
-    border-bottom: 1px solid #eee; /* linea debajo del menu */
+    border-bottom: 0.0625em solid #eee; /* linea debajo del menu */
 }
 
 /* nombre de la marca */
@@ -85,8 +85,8 @@ h1, h2, h3 {
 .subtitulo {
     font-size: 0.75em;
     font-weight: 600;
-    letter-spacing: 3px; /* separacion entre letras */
-    margin-bottom: 24px;
+    letter-spacing: 0.1875em; /* separacion entre letras */
+    margin-bottom: 1.5em;
     color: #777;
 }
 
@@ -111,7 +111,7 @@ h1, h2, h3 {
     font-size: 4em;
     font-weight: 700;
     line-height: 1.1; /* espacio entre lineas */
-    margin-bottom: 24px;
+    margin-bottom: 1.5em;
 }
 
 /* segundo titulo */
@@ -119,7 +119,7 @@ h1, h2, h3 {
     font-size: 2.625em;
     font-weight: 400;
     line-height: 1.2;
-    margin-bottom: 24px;
+    margin-bottom: 1.5em;
 }
 
 /* texto de la portada */
@@ -134,9 +134,9 @@ h1, h2, h3 {
     display: inline-block;
     background: #111111;
     color: #fff;
-    padding: 16px 28px; /* espacio interno */
-    margin-top: 15px;
-    border: 1px solid #111;
+    padding: 1em 1.75em; /* espacio interno */
+    margin-top: 0.9375em;
+    border: 0.0625em solid #111;
     text-decoration: none; /* saca el subrayado */
     transition: background-color 0.3s; /* suaviza el cambio */
 }
@@ -157,7 +157,7 @@ h1, h2, h3 {
 .seccion-caracteristicas {
     background: #fff;
     color: #111;
-    padding: 80px 0;
+    padding: 5em 0;
     min-height: 80vh;
 }
 
@@ -165,12 +165,12 @@ h1, h2, h3 {
 .seccion-caracteristicas h1 {
     font-size: 3em;
     font-weight: 700;
-    margin-bottom: 20px;
+    margin-bottom: 1.25em;
 }
 
 /* descripcion de la seccion */
 .descripcion {
-    max-width: 650px; /* ancho maximo */
+    max-width: 40.625em; /* ancho maximo */
     margin: 0 auto; /* centra el texto */
     color: #666;
     line-height: 1.7;
@@ -179,14 +179,14 @@ h1, h2, h3 {
 /* tarjetas de caracteristicas */
 .tarjeta {
     padding: 0;
-    border: 1px solid #eee;
+    border: 0.0625em solid #eee;
     background: #fff;
     transition: transform 0.3s; /* suaviza el movimiento */
 }
 
 /* mueve las tarjetas al pasar el mouse */
 .tarjeta:hover, .producto:hover {
-    transform: translateY(-5px);
+    transform: translateY(-0.3125em);
 }
 
 /* imagenes de las tarjetas y productos */
@@ -199,14 +199,14 @@ h1, h2, h3 {
 .tarjeta h2 {
     font-size: 1.375em;
     font-weight: 600;
-    margin: 20px 20px 10px;
+    margin: 1.25em 1.25em 0.625em;
 }
 
 /* textos de las tarjetas */
 .tarjeta p {
     color: #666;
     line-height: 1.7;
-    margin: 0 20px 15px;
+    margin: 0 1.25em 0.9375em;
 }
 
 /* enlaces de los productos */
@@ -216,7 +216,7 @@ h1, h2, h3 {
     text-decoration: none;
     font-size: 0.875em;
     font-weight: 600;
-    margin: 0 20px 25px;
+    margin: 0 1.25em 1.5625em;
 }
 
 /* efecto de los enlaces */
@@ -232,21 +232,21 @@ h1, h2, h3 {
 
 /* espacio y fondo de la seccion */
 .seccion-diseno {
-    padding: 80px 0;
+    padding: 5em 0;
     background: #fff;
 }
 
 /* texto de la seccion */
 .texto-diseno {
-    max-width: 750px;
-    margin-bottom: 40px;
+    max-width: 46.875em;
+    margin-bottom: 2.5em;
 }
 
 /* titulo del diseno */
 .texto-diseno h1 {
     font-size: 3em;
     font-weight: 700;
-    margin-bottom: 20px;
+    margin-bottom: 1.25em;
 }
 
 /* ultimo parrafo de la seccion */
@@ -270,7 +270,7 @@ h1, h2, h3 {
 
 /* espacio del contenido */
 .contenido-diseno {
-    padding: 25px;
+    padding: 1.5625em;
 }
 
 /* titulos de los bloques */
@@ -288,8 +288,8 @@ h1, h2, h3 {
 
 /* frase destacada */
 .frase-diseno {
-    margin-top: 80px;
-    padding: 60px 20px;
+    margin-top: 5em;
+    padding: 3.75em 1.25em;
     text-align: center; /* centra el texto */
     background: #f5f5f5;
 }
@@ -301,7 +301,7 @@ h1, h2, h3 {
 
 .frase-diseno p {
     color: #666;
-    margin: 15px 0 25px;
+    margin: 0.9375em 0 1.5625em;
 }
 
 
@@ -311,7 +311,7 @@ h1, h2, h3 {
 
 /* espacio de las categorias */
 .productos-categoria {
-    padding: 80px 0;
+    padding: 5em 0;
     min-height: 80vh;
     background: #fff;
 }
@@ -337,7 +337,7 @@ h1, h2, h3 {
 
 /* informacion de cada producto */
 .producto-info {
-    padding: 20px;
+    padding: 1.25em;
 }
 
 /* titulo del producto */
@@ -358,7 +358,7 @@ h1, h2, h3 {
 /* enlace para volver a la coleccion */
 .volver-coleccion {
     display: inline-block;
-    margin-top: 40px;
+    margin-top: 2.5em;
     color: #111;
     text-decoration: none;
     font-weight: 600;
@@ -370,11 +370,11 @@ h1, h2, h3 {
 
 /* colores disponibles */
 .colores {
-    margin-top: 15px;
+    margin-top: 0.9375em;
 }
 
 .colores p {
-    margin-bottom: 8px;
+    margin-bottom: 0.5em;
     font-weight: 600;
 }
 
@@ -384,8 +384,8 @@ h1, h2, h3 {
     width: 1.5625em;
     height: 1.5625em;
     border-radius: 50%; /* hace que sean circulos */
-    margin-right: 8px;
-    border: 1px solid #ccc;
+    margin-right: 0.5em;
+    border: 0.0625em solid #ccc;
 }
 
 /* colores de cada circulo */
@@ -403,15 +403,15 @@ h1, h2, h3 {
     display: flex;
     align-items: center;
     background: #e9e9e9;
-    min-height: 420px;
-    padding: 80px 0;
+    min-height: 26.25em;
+    padding: 5em 0;
 }
 
 /* titulo de la portada */
 .portada-especificaciones h1 {
     font-size: 3.4375em;
     font-weight: 700;
-    margin: 15px 0;
+    margin: 0.9375em 0;
 }
 
 /* texto de la portada */
@@ -421,12 +421,12 @@ h1, h2, h3 {
 
 /* espacio de la seccion */
 .seccion-especificaciones {
-    padding: 90px 0 100px;
+    padding: 5.625em 0 6.25em;
 }
 
 /* ancho del titulo */
 .titulo-especificaciones {
-    max-width: 600px;
+    max-width: 37.5em;
 }
 
 .titulo-especificaciones h2 {
@@ -442,8 +442,8 @@ h1, h2, h3 {
 /* tarjetas con informacion tecnica */
 .tarjeta-especificacion {
     background: #f5f5f5;
-    padding: 35px;
-    min-height: 200px;
+    padding: 2.1875em;
+    min-height: 12.5em;
 }
 
 .tarjeta-especificacion span {
@@ -454,7 +454,7 @@ h1, h2, h3 {
 .tarjeta-especificacion h3 {
     font-size: 1.4375em;
     font-weight: 600;
-    margin-top: 20px;
+    margin-top: 1.25em;
 }
 
 .tarjeta-especificacion p {
@@ -472,15 +472,15 @@ h1, h2, h3 {
     display: flex;
     align-items: center;
     background: #e9e9e9;
-    min-height: 350px;
-    padding: 70px 0;
+    min-height: 21.875em;
+    padding: 4.375em 0;
 }
 
 /* titulo de la portada */
 .portada-contacto h1 {
     font-size: 3.4375em;
     font-weight: 700;
-    margin: 15px 0;
+    margin: 0.9375em 0;
 }
 
 /* texto de la portada */
@@ -490,19 +490,19 @@ h1, h2, h3 {
 
 /* espacio de la seccion */
 .seccion-contacto {
-    padding: 90px 0 100px;
+    padding: 5.625em 0 6.25em;
 }
 
 /* titulo de contacto */
 .seccion-contacto h2 {
     font-size: 2em;
     font-weight: 700;
-    margin-bottom: 20px;
+    margin-bottom: 1.25em;
 }
 
 /* datos de contacto */
 .datos-contacto {
-    margin-top: 45px;
+    margin-top: 2.8125em;
 }
 
 .datos-contacto h5 {
@@ -511,14 +511,14 @@ h1, h2, h3 {
 }
 
 .datos-contacto p {
-    margin-bottom: 25px;
+    margin-bottom: 1.5625em;
 }
 
 /* campos del formulario */
 .seccion-contacto .form-control {
-    padding: 12px;
+    padding: 0.75em;
     border-radius: 0;
-    border: 1px solid #ccc;
+    border: 0.0625em solid #ccc;
 }
 
 /* cuando seleccionamos un campo */
@@ -529,7 +529,7 @@ h1, h2, h3 {
 
 /* boton del formulario */
 .seccion-contacto .btn {
-    padding: 12px 28px;
+    padding: 0.75em 1.75em;
     border-radius: 0;
 }
 
@@ -540,8 +540,8 @@ h1, h2, h3 {
 
 /* estilos del footer */
 .pie-pagina {
-    padding: 25px 0;
-    border-top: 1px solid #eee;
+    padding: 1.5625em 0;
+    border-top: 0.0625em solid #eee;
     text-align: center;
     color: #666;
     font-size: 0.8125em;
@@ -558,10 +558,10 @@ h1, h2, h3 {
 ================================= */
 
 /* adapta la pagina a pantallas medianas */
-@media (max-width: 991px) {
+@media (max-width: 61.9375em) {
 
     .portada {
-        padding: 50px 0;
+        padding: 3.125em 0;
         text-align: center;
         background-position: 60% center;
     }
@@ -573,11 +573,11 @@ h1, h2, h3 {
 }
 
 /* adapta la pagina a celulares */
-@media (max-width: 768px) {
+@media (max-width: 48em) {
 
     .seccion-caracteristicas,
     .seccion-diseno {
-        padding: 50px 0;
+        padding: 3.125em 0;
     }
 
     .seccion-caracteristicas h1,
@@ -588,8 +588,8 @@ h1, h2, h3 {
     .tarjeta { margin-bottom: 10px; }
 
     .frase-diseno {
-        margin-top: 50px;
-        padding: 40px 15px;
+        margin-top: 3.125em;
+        padding: 2.5em 0.9375em;
     }
 
     .frase-diseno h2 { font-size: 1.75em; }
